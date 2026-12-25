@@ -1,3 +1,5 @@
+> **This paper has moved** to https://github.com/Ruwad-io/papers/tree/main/ising-minus-two. This repository is kept as a read-only archive.
+
 # Max-Cut and Ising ground states near smallest eigenvalue -2: polynomial up to 2.021, NP-hard beyond 2.086
 
 **Sameh Mohamed** — Ruwad, Paris, France — abonur@ruwad.io
